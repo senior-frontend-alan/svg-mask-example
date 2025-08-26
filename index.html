@@ -5,6 +5,512 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Наложение маски на изображение</title>
     <link href="tailwind.css" rel="stylesheet" />
+    <svg width="0" height="0" style="position: absolute; visibility: hidden">
+      <defs>
+        <!-- Определения из mask.svg -->
+        <clipPath id="clip0_9082_3481">
+          <rect width="472" height="315" fill="white" />
+        </clipPath>
+        <clipPath id="clip1_9082_3481">
+          <rect width="472" height="315" fill="white" />
+        </clipPath>
+        <clipPath id="clip5_9082_3481">
+          <rect width="472" height="315" fill="white" />
+        </clipPath>
+        <filter
+          id="filter0_f_9082_3481"
+          x="-294.999"
+          y="-76.6276"
+          width="1062.38"
+          height="731.31"
+          filterUnits="userSpaceOnUse"
+          color-interpolation-filters="sRGB"
+        >
+          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feBlend
+            mode="normal"
+            in="SourceGraphic"
+            in2="BackgroundImageFix"
+            result="shape"
+          />
+          <feGaussianBlur
+            stdDeviation="50"
+            result="effect1_foregroundBlur_9082_3481"
+          />
+        </filter>
+        <clipPath
+          id="bgblur_2_9082_3481_clip_path"
+          transform="translate(294.999 76.6276)"
+        >
+          <path
+            d="M-17.2439 23.3724C-12.5651 33.8324 -7.32133 44.1194 -1.49907 54.2039C111.443 249.826 398.806 295.36 640.344 155.908C640.785 155.654 641.224 155.397 641.664 155.142L667.379 199.682L52.501 554.682L-194.999 125.999L-17.2439 23.3724Z"
+          />
+        </clipPath>
+        <filter
+          id="filter1_f_9082_3481"
+          x="-68"
+          y="-80"
+          width="185"
+          height="475"
+          filterUnits="userSpaceOnUse"
+          color-interpolation-filters="sRGB"
+        >
+          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feBlend
+            mode="normal"
+            in="SourceGraphic"
+            in2="BackgroundImageFix"
+            result="shape"
+          />
+          <feGaussianBlur
+            stdDeviation="40"
+            result="effect1_foregroundBlur_9082_3481"
+          />
+        </filter>
+        <filter
+          id="filter2_f_9082_3481"
+          x="-28"
+          y="-20"
+          width="65"
+          height="355"
+          filterUnits="userSpaceOnUse"
+          color-interpolation-filters="sRGB"
+        >
+          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feBlend
+            mode="normal"
+            in="SourceGraphic"
+            in2="BackgroundImageFix"
+            result="shape"
+          />
+          <feGaussianBlur
+            stdDeviation="10"
+            result="effect1_foregroundBlur_9082_3481"
+          />
+        </filter>
+        <clipPath
+          id="bgblur_3_9082_3481_clip_path"
+          transform="translate(28 20)"
+        >
+          <path d="M-8 0V315H17V0H-8Z" />
+        </clipPath>
+        <filter
+          id="filter3_f_9082_3481"
+          x="-80"
+          y="222"
+          width="632"
+          height="185"
+          filterUnits="userSpaceOnUse"
+          color-interpolation-filters="sRGB"
+        >
+          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feBlend
+            mode="normal"
+            in="SourceGraphic"
+            in2="BackgroundImageFix"
+            result="shape"
+          />
+          <feGaussianBlur
+            stdDeviation="40"
+            result="effect1_foregroundBlur_9082_3481"
+          />
+        </filter>
+        <filter
+          id="filter4_f_9082_3481"
+          x="-20"
+          y="282"
+          width="512"
+          height="65"
+          filterUnits="userSpaceOnUse"
+          color-interpolation-filters="sRGB"
+        >
+          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feBlend
+            mode="normal"
+            in="SourceGraphic"
+            in2="BackgroundImageFix"
+            result="shape"
+          />
+          <feGaussianBlur
+            stdDeviation="10"
+            result="effect1_foregroundBlur_9082_3481"
+          />
+        </filter>
+        <clipPath
+          id="bgblur_4_9082_3481_clip_path"
+          transform="translate(20 -282)"
+        >
+          <path d="M472 302L0 302V327L472 327V302Z" />
+        </clipPath>
+        <radialGradient
+          id="paint0_radial_9082_3481"
+          cx="0"
+          cy="0"
+          r="1"
+          gradientUnits="userSpaceOnUse"
+          gradientTransform="translate(26.9388 246.387) rotate(-0.399551) scale(266.606 229.248)"
+        >
+          <stop stop-color="#BAE5FF" />
+          <stop offset="0.996" stop-color="#BAE5FF" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient
+          id="paint1_linear_9082_3481"
+          x1="375.846"
+          y1="-77.05"
+          x2="285.302"
+          y2="102.838"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0.195763" stop-color="#BAE5FF" stop-opacity="0.8" />
+          <stop offset="0.508686" stop-color="#BAE5FF" stop-opacity="0.3" />
+          <stop offset="1" stop-color="#BAE5FF" stop-opacity="0" />
+        </linearGradient>
+
+        <!-- Определения из vignette-mask.svg -->
+        <!-- Радиальные градиенты для виньеток -->
+        <radialGradient
+          id="vignetteWhite"
+          cx="50%"
+          cy="50%"
+          r="75%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0" />
+          <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.2" />
+          <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.6" />
+          <stop offset="90%" stop-color="#FFFFFF" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="vignetteBlue"
+          cx="50%"
+          cy="50%"
+          r="75%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="#BAE5FF" stop-opacity="0" />
+          <stop offset="40%" stop-color="#BAE5FF" stop-opacity="0" />
+          <stop offset="60%" stop-color="#BAE5FF" stop-opacity="0.2" />
+          <stop offset="70%" stop-color="#BAE5FF" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#BAE5FF" stop-opacity="0.6" />
+          <stop offset="90%" stop-color="#BAE5FF" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="#BAE5FF" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="vignetteGold"
+          cx="50%"
+          cy="50%"
+          r="75%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="#FFD700" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFD700" stop-opacity="0" />
+          <stop offset="60%" stop-color="#FFD700" stop-opacity="0.2" />
+          <stop offset="70%" stop-color="#FFD700" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFD700" stop-opacity="0.6" />
+          <stop offset="90%" stop-color="#FFD700" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="#FFD700" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="vignettePink"
+          cx="50%"
+          cy="50%"
+          r="75%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="#FFC0CB" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFC0CB" stop-opacity="0" />
+          <stop offset="60%" stop-color="#FFC0CB" stop-opacity="0.2" />
+          <stop offset="70%" stop-color="#FFC0CB" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFC0CB" stop-opacity="0.6" />
+          <stop offset="90%" stop-color="#FFC0CB" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="#FFC0CB" stop-opacity="1" />
+        </radialGradient>
+
+        <!-- Градиенты для виньеток без левого верхнего и правого нижнего углов -->
+        <radialGradient
+          id="diagonalWhite"
+          cx="100%"
+          cy="0%"
+          r="141.4%"
+          fx="100%"
+          fy="0%"
+        >
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.2" />
+          <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.7" />
+          <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="diagonalBlue"
+          cx="100%"
+          cy="0%"
+          r="141.4%"
+          fx="100%"
+          fy="0%"
+        >
+          <stop offset="0%" stop-color="#BAE5FF" stop-opacity="0" />
+          <stop offset="40%" stop-color="#BAE5FF" stop-opacity="0.2" />
+          <stop offset="60%" stop-color="#BAE5FF" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#BAE5FF" stop-opacity="0.7" />
+          <stop offset="100%" stop-color="#BAE5FF" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="diagonalGold"
+          cx="0%"
+          cy="100%"
+          r="141.4%"
+          fx="0%"
+          fy="100%"
+        >
+          <stop offset="0%" stop-color="#FFD700" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFD700" stop-opacity="0.2" />
+          <stop offset="60%" stop-color="#FFD700" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFD700" stop-opacity="0.7" />
+          <stop offset="100%" stop-color="#FFD700" stop-opacity="1" />
+        </radialGradient>
+
+        <radialGradient
+          id="diagonalPink"
+          cx="0%"
+          cy="100%"
+          r="141.4%"
+          fx="0%"
+          fy="100%"
+        >
+          <stop offset="0%" stop-color="#FFC0CB" stop-opacity="0" />
+          <stop offset="40%" stop-color="#FFC0CB" stop-opacity="0.2" />
+          <stop offset="60%" stop-color="#FFC0CB" stop-opacity="0.4" />
+          <stop offset="80%" stop-color="#FFC0CB" stop-opacity="0.7" />
+          <stop offset="100%" stop-color="#FFC0CB" stop-opacity="1" />
+        </radialGradient>
+
+        <!-- Сложные маски с линейными градиентами -->
+        <!-- Градиент с угла в угол -->
+        <linearGradient id="cornerToCorner" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#FF5733" stop-opacity="1" />
+          <stop offset="50%" stop-color="#33FF57" stop-opacity="0.7" />
+          <stop offset="100%" stop-color="#3357FF" stop-opacity="1" />
+        </linearGradient>
+
+        <!-- Градиент сверху вниз -->
+        <linearGradient id="topToBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stop-color="#FF00FF" stop-opacity="1" />
+          <stop offset="50%" stop-color="#FF00FF" stop-opacity="0.3" />
+          <stop offset="100%" stop-color="#00FFFF" stop-opacity="1" />
+        </linearGradient>
+
+        <!-- Сложный радиальный градиент с несколькими цветами -->
+        <radialGradient
+          id="rainbowVignette"
+          cx="50%"
+          cy="50%"
+          r="75%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="#FF0000" stop-opacity="0" />
+          <stop offset="20%" stop-color="#FF7F00" stop-opacity="0.2" />
+          <stop offset="40%" stop-color="#FFFF00" stop-opacity="0.4" />
+          <stop offset="60%" stop-color="#00FF00" stop-opacity="0.6" />
+          <stop offset="80%" stop-color="#0000FF" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="#8B00FF" stop-opacity="1" />
+        </radialGradient>
+
+        <!-- Градиент для эффекта фигур (замена shapeMask) -->
+        <radialGradient
+          id="shapeGradient"
+          cx="50%"
+          cy="50%"
+          r="100%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="white" stop-opacity="0.5" />
+          <stop offset="25%" stop-color="white" stop-opacity="0.5" />
+          <stop offset="26%" stop-color="transparent" stop-opacity="0.8" />
+          <stop offset="40%" stop-color="transparent" stop-opacity="0.8" />
+          <stop offset="41%" stop-color="white" stop-opacity="0.5" />
+          <stop offset="100%" stop-color="white" stop-opacity="0.5" />
+        </radialGradient>
+
+        <!-- Градиент для эффекта текста (замена textMask) -->
+        <radialGradient
+          id="textGradient"
+          cx="50%"
+          cy="50%"
+          r="100%"
+          fx="50%"
+          fy="50%"
+        >
+          <stop offset="0%" stop-color="white" stop-opacity="0.8" />
+          <stop offset="30%" stop-color="white" stop-opacity="0.8" />
+          <stop offset="31%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="32%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="33%" stop-color="white" stop-opacity="0.8" />
+          <stop offset="100%" stop-color="white" stop-opacity="0.8" />
+        </radialGradient>
+
+        <!-- Градиент с полосами (замена stripeMask) -->
+        <linearGradient
+          id="stripePatternGradient"
+          x1="0%"
+          y1="0%"
+          x2="100%"
+          y2="0%"
+        >
+          <stop offset="0%" stop-color="white" stop-opacity="1" />
+          <stop offset="10%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="10%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="20%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="20%" stop-color="white" stop-opacity="1" />
+          <stop offset="30%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="30%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="40%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="40%" stop-color="white" stop-opacity="1" />
+          <stop offset="50%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="50%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="60%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="60%" stop-color="white" stop-opacity="1" />
+          <stop offset="70%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="70%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="80%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="80%" stop-color="white" stop-opacity="1" />
+          <stop offset="90%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="90%" stop-color="transparent" stop-opacity="1" />
+          <stop offset="100%" stop-color="transparent" stop-opacity="1" />
+        </linearGradient>
+
+        <!-- Маска с разными фигурами -->
+        <mask id="shapeMask">
+          <rect width="472" height="315" fill="white" opacity="0.5" />
+          <circle cx="236" cy="157.5" r="80" fill="black" opacity="0.8" />
+          <rect
+            x="136"
+            y="57.5"
+            width="200"
+            height="200"
+            fill="black"
+            opacity="0.5"
+            transform="rotate(45, 236, 157.5)"
+          />
+        </mask>
+
+        <!-- Маска с текстом -->
+        <mask id="textMask">
+          <rect width="472" height="315" fill="white" opacity="0.8" />
+          <text
+            x="236"
+            y="157.5"
+            font-size="72"
+            font-weight="bold"
+            text-anchor="middle"
+            fill="black"
+          >
+            ФОТО
+          </text>
+        </mask>
+
+        <!-- Градиентная маска с полосами -->
+        <linearGradient id="stripeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="white" stop-opacity="1" />
+          <stop offset="10%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="10%" stop-color="black" stop-opacity="1" />
+          <stop offset="20%" stop-color="black" stop-opacity="1" />
+          <stop offset="20%" stop-color="white" stop-opacity="1" />
+          <stop offset="30%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="30%" stop-color="black" stop-opacity="1" />
+          <stop offset="40%" stop-color="black" stop-opacity="1" />
+          <stop offset="40%" stop-color="white" stop-opacity="1" />
+          <stop offset="50%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="50%" stop-color="black" stop-opacity="1" />
+          <stop offset="60%" stop-color="black" stop-opacity="1" />
+          <stop offset="60%" stop-color="white" stop-opacity="1" />
+          <stop offset="70%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="70%" stop-color="black" stop-opacity="1" />
+          <stop offset="80%" stop-color="black" stop-opacity="1" />
+          <stop offset="80%" stop-color="white" stop-opacity="1" />
+          <stop offset="90%" stop-color="white" stop-opacity="0.3" />
+          <stop offset="90%" stop-color="black" stop-opacity="1" />
+          <stop offset="100%" stop-color="black" stop-opacity="1" />
+        </linearGradient>
+
+        <mask id="stripeMask">
+          <rect width="472" height="315" fill="url(#stripeGradient)" />
+        </mask>
+      </defs>
+
+      <!-- Группы с виньетками для разных цветов -->
+      <g id="whiteVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#vignetteWhite)" />
+      </g>
+
+      <g id="blueVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#vignetteBlue)" />
+      </g>
+
+      <g id="goldVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#vignetteGold)" />
+      </g>
+
+      <g id="pinkVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#vignettePink)" />
+      </g>
+
+      <!-- Виньетки без левого верхнего и правого нижнего углов -->
+      <g id="diagonalWhiteVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#diagonalWhite)" />
+      </g>
+
+      <g id="diagonalBlueVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#diagonalBlue)" />
+      </g>
+
+      <g id="diagonalGoldVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#diagonalGold)" />
+      </g>
+
+      <g id="diagonalPinkVignette" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#diagonalPink)" />
+      </g>
+
+      <!-- Сложные маски -->
+      <g id="cornerToCornerGradient" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#cornerToCorner)" />
+      </g>
+
+      <g id="topToBottomGradient" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#topToBottom)" />
+      </g>
+
+      <g id="rainbowEffect" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#rainbowVignette)" />
+      </g>
+
+      <g id="shapeEffect" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#shapeGradient)" />
+      </g>
+
+      <g id="textEffect" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#textGradient)" />
+      </g>
+
+      <g id="stripeEffect" style="mix-blend-mode: screen">
+        <rect width="472" height="315" fill="url(#stripePatternGradient)" />
+      </g>
+    </svg>
   </head>
   <body class="m-0 p-6" style="background-color: #0c0b10">
     <div class="max-w-6xl mx-auto p-4 rounded-lg shadow-md">
@@ -76,7 +582,7 @@
                 width="472"
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
-                mask="url(mask.svg#clip0_9082_3481)"
+                mask="url(#clip0_9082_3481)"
               />
             </svg>
             <div
@@ -101,7 +607,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#whiteVignette" />
+              <use href="#whiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -125,7 +631,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#blueVignette" />
+              <use href="#blueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -149,7 +655,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#goldVignette" />
+              <use href="#goldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -173,7 +679,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#pinkVignette" />
+              <use href="#pinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -197,7 +703,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+              <use href="#diagonalWhiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -221,7 +727,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalBlueVignette" />
+              <use href="#diagonalBlueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -245,7 +751,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalGoldVignette" />
+              <use href="#diagonalGoldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -269,7 +775,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalPinkVignette" />
+              <use href="#diagonalPinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -292,7 +798,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#cornerToCornerGradient" />
+              <use href="#cornerToCornerGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -316,7 +822,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#topToBottomGradient" />
+              <use href="#topToBottomGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -340,7 +846,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#rainbowEffect" />
+              <use href="#rainbowEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -364,7 +870,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#shapeEffect" />
+              <use href="#shapeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -388,7 +894,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#textEffect" />
+              <use href="#textEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -412,7 +918,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#stripeEffect" />
+              <use href="#stripeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -442,7 +948,7 @@
                 width="472"
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
-                mask="url(mask.svg#clip0_9082_3481)"
+                mask="url(#clip0_9082_3481)"
               />
             </svg>
             <div
@@ -467,7 +973,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#whiteVignette" />
+              <use href="#whiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -491,7 +997,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#blueVignette" />
+              <use href="#blueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -515,7 +1021,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#goldVignette" />
+              <use href="#goldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -539,7 +1045,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#pinkVignette" />
+              <use href="#pinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -563,7 +1069,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+              <use href="#diagonalWhiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -587,7 +1093,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalBlueVignette" />
+              <use href="#diagonalBlueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -611,7 +1117,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalGoldVignette" />
+              <use href="#diagonalGoldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -635,7 +1141,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalPinkVignette" />
+              <use href="#diagonalPinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -658,7 +1164,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#cornerToCornerGradient" />
+              <use href="#cornerToCornerGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -682,7 +1188,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#topToBottomGradient" />
+              <use href="#topToBottomGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -706,7 +1212,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#rainbowEffect" />
+              <use href="#rainbowEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -730,7 +1236,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#shapeEffect" />
+              <use href="#shapeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -754,7 +1260,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#textEffect" />
+              <use href="#textEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -778,7 +1284,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#stripeEffect" />
+              <use href="#stripeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -808,7 +1314,7 @@
                 width="472"
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
-                mask="url(mask.svg#clip0_9082_3481)"
+                mask="url(#clip0_9082_3481)"
               />
             </svg>
             <div
@@ -833,7 +1339,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#whiteVignette" />
+              <use href="#whiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -857,7 +1363,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#blueVignette" />
+              <use href="#blueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -881,7 +1387,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#goldVignette" />
+              <use href="#goldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -905,7 +1411,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#pinkVignette" />
+              <use href="#pinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -929,7 +1435,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+              <use href="#diagonalWhiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -953,7 +1459,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalBlueVignette" />
+              <use href="#diagonalBlueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -977,7 +1483,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalGoldVignette" />
+              <use href="#diagonalGoldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1001,7 +1507,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalPinkVignette" />
+              <use href="#diagonalPinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1024,7 +1530,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#cornerToCornerGradient" />
+              <use href="#cornerToCornerGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1048,7 +1554,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#topToBottomGradient" />
+              <use href="#topToBottomGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1072,7 +1578,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#rainbowEffect" />
+              <use href="#rainbowEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1096,7 +1602,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#shapeEffect" />
+              <use href="#shapeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1120,7 +1626,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#textEffect" />
+              <use href="#textEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1144,7 +1650,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#stripeEffect" />
+              <use href="#stripeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1174,7 +1680,7 @@
                 width="472"
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
-                mask="url(mask.svg#clip0_9082_3481)"
+                mask="url(#clip0_9082_3481)"
               />
             </svg>
             <div
@@ -1199,7 +1705,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#whiteVignette" />
+              <use href="#whiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1223,7 +1729,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#blueVignette" />
+              <use href="#blueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1247,7 +1753,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#goldVignette" />
+              <use href="#goldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1271,7 +1777,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#pinkVignette" />
+              <use href="#pinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1295,7 +1801,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+              <use href="#diagonalWhiteVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1319,7 +1825,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalBlueVignette" />
+              <use href="#diagonalBlueVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1343,7 +1849,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalGoldVignette" />
+              <use href="#diagonalGoldVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1367,7 +1873,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#diagonalPinkVignette" />
+              <use href="#diagonalPinkVignette" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1390,7 +1896,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#cornerToCornerGradient" />
+              <use href="#cornerToCornerGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1414,7 +1920,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#topToBottomGradient" />
+              <use href="#topToBottomGradient" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1438,7 +1944,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#rainbowEffect" />
+              <use href="#rainbowEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1462,7 +1968,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#shapeEffect" />
+              <use href="#shapeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1486,7 +1992,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#textEffect" />
+              <use href="#textEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
@@ -1510,7 +2016,7 @@
                 height="315"
                 preserveAspectRatio="xMidYMid slice"
               />
-              <use href="vignette-mask.svg#stripeEffect" />
+              <use href="#stripeEffect" />
             </svg>
             <div
               class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
