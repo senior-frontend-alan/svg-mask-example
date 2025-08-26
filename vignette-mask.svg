@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="472" height="315" viewBox="0 0 472 315" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Радиальные градиенты для виньеток -->
+    <radialGradient id="vignetteWhite" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.6"/>
+      <stop offset="90%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="vignetteBlue" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#BAE5FF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#BAE5FF" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#BAE5FF" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#BAE5FF" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#BAE5FF" stop-opacity="0.6"/>
+      <stop offset="90%" stop-color="#BAE5FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#BAE5FF" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="vignetteGold" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFD700" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#FFD700" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#FFD700" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFD700" stop-opacity="0.6"/>
+      <stop offset="90%" stop-color="#FFD700" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="vignettePink" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#FFC0CB" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFC0CB" stop-opacity="0"/>
+      <stop offset="60%" stop-color="#FFC0CB" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#FFC0CB" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFC0CB" stop-opacity="0.6"/>
+      <stop offset="90%" stop-color="#FFC0CB" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#FFC0CB" stop-opacity="1"/>
+    </radialGradient>
+
+    <!-- Градиенты для виньеток без левого верхнего и правого нижнего углов -->
+    <radialGradient id="diagonalWhite" cx="100%" cy="0%" r="141.4%" fx="100%" fy="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="diagonalBlue" cx="100%" cy="0%" r="141.4%" fx="100%" fy="0%">
+      <stop offset="0%" stop-color="#BAE5FF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#BAE5FF" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#BAE5FF" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#BAE5FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#BAE5FF" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="diagonalGold" cx="0%" cy="100%" r="141.4%" fx="0%" fy="100%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFD700" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#FFD700" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFD700" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="1"/>
+    </radialGradient>
+    
+    <radialGradient id="diagonalPink" cx="0%" cy="100%" r="141.4%" fx="0%" fy="100%">
+      <stop offset="0%" stop-color="#FFC0CB" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#FFC0CB" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#FFC0CB" stop-opacity="0.4"/>
+      <stop offset="80%" stop-color="#FFC0CB" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FFC0CB" stop-opacity="1"/>
+    </radialGradient>
+
+
+    <!-- Сложные маски с линейными градиентами -->
+    <!-- Градиент с угла в угол -->
+    <linearGradient id="cornerToCorner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5733" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#33FF57" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3357FF" stop-opacity="1"/>
+    </linearGradient>
+    
+    <!-- Градиент сверху вниз -->
+    <linearGradient id="topToBottom" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF00FF" stop-opacity="1"/>
+      <stop offset="50%" stop-color="#FF00FF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00FFFF" stop-opacity="1"/>
+    </linearGradient>
+    
+    <!-- Сложный радиальный градиент с несколькими цветами -->
+    <radialGradient id="rainbowVignette" cx="50%" cy="50%" r="75%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#FF0000" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#FF7F00" stop-opacity="0.2"/>
+      <stop offset="40%" stop-color="#FFFF00" stop-opacity="0.4"/>
+      <stop offset="60%" stop-color="#00FF00" stop-opacity="0.6"/>
+      <stop offset="80%" stop-color="#0000FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8B00FF" stop-opacity="1"/>
+    </radialGradient>
+    
+    <!-- Маска с разными фигурами -->
+    <mask id="shapeMask">
+      <rect width="472" height="315" fill="white" opacity="0.5"/>
+      <circle cx="236" cy="157.5" r="80" fill="black" opacity="0.8"/>
+      <rect x="136" y="57.5" width="200" height="200" fill="black" opacity="0.5" transform="rotate(45, 236, 157.5)"/>
+    </mask>
+    
+    <!-- Маска с текстом -->
+    <mask id="textMask">
+      <rect width="472" height="315" fill="white" opacity="0.8"/>
+      <text x="236" y="157.5" font-size="72" font-weight="bold" text-anchor="middle" fill="black">ФОТО</text>
+    </mask>
+    
+    <!-- Градиентная маска с полосами -->
+    <linearGradient id="stripeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="white" stop-opacity="1"/>
+      <stop offset="10%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="10%" stop-color="black" stop-opacity="1"/>
+      <stop offset="20%" stop-color="black" stop-opacity="1"/>
+      <stop offset="20%" stop-color="white" stop-opacity="1"/>
+      <stop offset="30%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="30%" stop-color="black" stop-opacity="1"/>
+      <stop offset="40%" stop-color="black" stop-opacity="1"/>
+      <stop offset="40%" stop-color="white" stop-opacity="1"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="black" stop-opacity="1"/>
+      <stop offset="60%" stop-color="black" stop-opacity="1"/>
+      <stop offset="60%" stop-color="white" stop-opacity="1"/>
+      <stop offset="70%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="black" stop-opacity="1"/>
+      <stop offset="80%" stop-color="black" stop-opacity="1"/>
+      <stop offset="80%" stop-color="white" stop-opacity="1"/>
+      <stop offset="90%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="90%" stop-color="black" stop-opacity="1"/>
+      <stop offset="100%" stop-color="black" stop-opacity="1"/>
+    </linearGradient>
+    
+    <mask id="stripeMask">
+      <rect width="472" height="315" fill="url(#stripeGradient)"/>
+    </mask>
+  </defs>
+  
+  <!-- Группы с виньетками для разных цветов -->
+  <g id="whiteVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#vignetteWhite)"/>
+  </g>
+  
+  <g id="blueVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#vignetteBlue)"/>
+  </g>
+  
+  <g id="goldVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#vignetteGold)"/>
+  </g>
+  
+  <g id="pinkVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#vignettePink)"/>
+  </g>
+  
+  <!-- Виньетки без левого верхнего и правого нижнего углов -->
+  <g id="diagonalWhiteVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#diagonalWhite)"/>
+  </g>
+  
+  <g id="diagonalBlueVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#diagonalBlue)"/>
+  </g>
+  
+  <g id="diagonalGoldVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#diagonalGold)"/>
+  </g>
+  
+  <g id="diagonalPinkVignette" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#diagonalPink)"/>
+  </g>
+  
+  <!-- Сложные маски -->
+  <g id="cornerToCornerGradient" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#cornerToCorner)"/>
+  </g>
+  
+  <g id="topToBottomGradient" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#topToBottom)"/>
+  </g>
+  
+  <g id="rainbowEffect" style="mix-blend-mode: screen">
+    <rect width="472" height="315" fill="url(#rainbowVignette)"/>
+  </g>
+  
+  <g id="shapeEffect">
+    <rect width="472" height="315" fill="white" mask="url(#shapeMask)"/>
+  </g>
+  
+  <g id="textEffect">
+    <rect width="472" height="315" fill="white" mask="url(#textMask)"/>
+  </g>
+  
+  <g id="stripeEffect">
+    <rect width="472" height="315" fill="white" mask="url(#stripeMask)"/>
+  </g>
+</svg>

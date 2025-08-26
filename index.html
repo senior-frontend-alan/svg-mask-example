@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Наложение маски на изображение</title>
+    <link href="tailwind.css" rel="stylesheet" />
+  </head>
+  <body class="m-0 p-6" style="background-color: #0c0b10">
+    <div class="max-w-6xl mx-auto p-4 rounded-lg shadow-md">
+      <h2 class="text-2xl font-bold text-center m-4">
+        Наложение маски на изображение
+      </h2>
+      <div class="flex flex-col flex-row gap-6">
+        <div class="flex-1">
+          <h3 class="text-xl font-medium text-center">
+            Оригинальное изображение
+          </h3>
+          <img
+            src="Pic_4.jpg"
+            alt="Оригинальное изображение"
+            class="w-full h-auto block"
+          />
+        </div>
+
+        <div class="flex flex-1 flex-col">
+          <h3 class="text-xl font-medium text-center">
+            Пример с собственной маской
+          </h3>
+          <div class="relative" style="aspect-ratio: 472/315">
+            <!-- Используем SVG как контейнер для изображения и маски -->
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <defs>
+                <!-- Создаем собственную маску -->
+                <mask id="invertedMask">
+                  <rect width="472" height="315" fill="white" />
+                  <circle cx="236" cy="157.5" r="100" fill="black" />
+                </mask>
+              </defs>
+
+              <!-- Изображение с применением инвертированной маски -->
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(#invertedMask)"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <!-- Изображение 1 Примеры использования виньетки-маски -->
+      <div class="container mt-8">
+        <h2 class="text-xl font-bold mb-4">Примеры масок</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Маска из задачи -->
+
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(mask.svg#clip0_9082_3481)"
+              />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска из задачи
+            </div>
+          </div>
+
+          <!-- Белая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#whiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая виньетка
+            </div>
+          </div>
+
+          <!-- Голубая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#blueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая виньетка
+            </div>
+          </div>
+
+          <!-- Золотая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#goldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая виньетка
+            </div>
+          </div>
+
+          <!-- Розовая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#pinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая виньетка
+            </div>
+          </div>
+
+          <!-- Диагональные виньетки -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая диагональная
+            </div>
+          </div>
+
+          <!-- Голубая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalBlueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая диагональная
+            </div>
+          </div>
+
+          <!-- Золотая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalGoldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая диагональная
+            </div>
+          </div>
+
+          <!-- Розовая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalPinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая диагональная
+            </div>
+          </div>
+          <!-- Градиент с угла в угол -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#cornerToCornerGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент с угла в угол
+            </div>
+          </div>
+
+          <!-- Градиент сверху вниз -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#topToBottomGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент сверху вниз
+            </div>
+          </div>
+
+          <!-- Радужный эффект -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#rainbowEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Радужный эффект
+            </div>
+          </div>
+
+          <!-- Маска с фигурами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#shapeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с фигурами
+            </div>
+          </div>
+
+          <!-- Маска с текстом -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#textEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с текстом
+            </div>
+          </div>
+
+          <!-- Маска с полосами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_4.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#stripeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с полосами
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Изображение 2 Примеры использования виньетки-маски -->
+      <div class="container mt-8">
+        <h2 class="text-xl font-bold mb-4">Примеры масок</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Маска из задачи -->
+
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(mask.svg#clip0_9082_3481)"
+              />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска из задачи
+            </div>
+          </div>
+
+          <!-- Белая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#whiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая виньетка
+            </div>
+          </div>
+
+          <!-- Голубая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#blueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая виньетка
+            </div>
+          </div>
+
+          <!-- Золотая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#goldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая виньетка
+            </div>
+          </div>
+
+          <!-- Розовая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#pinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая виньетка
+            </div>
+          </div>
+
+          <!-- Диагональные виньетки -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая диагональная
+            </div>
+          </div>
+
+          <!-- Голубая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalBlueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая диагональная
+            </div>
+          </div>
+
+          <!-- Золотая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalGoldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая диагональная
+            </div>
+          </div>
+
+          <!-- Розовая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalPinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая диагональная
+            </div>
+          </div>
+          <!-- Градиент с угла в угол -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#cornerToCornerGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент с угла в угол
+            </div>
+          </div>
+
+          <!-- Градиент сверху вниз -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#topToBottomGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент сверху вниз
+            </div>
+          </div>
+
+          <!-- Радужный эффект -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#rainbowEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Радужный эффект
+            </div>
+          </div>
+
+          <!-- Маска с фигурами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#shapeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с фигурами
+            </div>
+          </div>
+
+          <!-- Маска с текстом -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#textEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с текстом
+            </div>
+          </div>
+
+          <!-- Маска с полосами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_3.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#stripeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с полосами
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Изображение 3 Примеры использования виньетки-маски -->
+      <div class="container mt-8">
+        <h2 class="text-xl font-bold mb-4">Примеры масок</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Маска из задачи -->
+
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(mask.svg#clip0_9082_3481)"
+              />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска из задачи
+            </div>
+          </div>
+
+          <!-- Белая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#whiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая виньетка
+            </div>
+          </div>
+
+          <!-- Голубая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#blueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая виньетка
+            </div>
+          </div>
+
+          <!-- Золотая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#goldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая виньетка
+            </div>
+          </div>
+
+          <!-- Розовая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#pinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая виньетка
+            </div>
+          </div>
+
+          <!-- Диагональные виньетки -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая диагональная
+            </div>
+          </div>
+
+          <!-- Голубая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalBlueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая диагональная
+            </div>
+          </div>
+
+          <!-- Золотая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalGoldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая диагональная
+            </div>
+          </div>
+
+          <!-- Розовая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalPinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая диагональная
+            </div>
+          </div>
+          <!-- Градиент с угла в угол -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#cornerToCornerGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент с угла в угол
+            </div>
+          </div>
+
+          <!-- Градиент сверху вниз -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#topToBottomGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент сверху вниз
+            </div>
+          </div>
+
+          <!-- Радужный эффект -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#rainbowEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Радужный эффект
+            </div>
+          </div>
+
+          <!-- Маска с фигурами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#shapeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с фигурами
+            </div>
+          </div>
+
+          <!-- Маска с текстом -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#textEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с текстом
+            </div>
+          </div>
+
+          <!-- Маска с полосами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_2.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#stripeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с полосами
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Изображение 4 Примеры использования виньетки-маски -->
+      <div class="container mt-8">
+        <h2 class="text-xl font-bold mb-4">Примеры масок</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <!-- Маска из задачи -->
+
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+                mask="url(mask.svg#clip0_9082_3481)"
+              />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска из задачи
+            </div>
+          </div>
+
+          <!-- Белая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#whiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая виньетка
+            </div>
+          </div>
+
+          <!-- Голубая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#blueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая виньетка
+            </div>
+          </div>
+
+          <!-- Золотая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#goldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая виньетка
+            </div>
+          </div>
+
+          <!-- Розовая виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#pinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая виньетка
+            </div>
+          </div>
+
+          <!-- Диагональные виньетки -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalWhiteVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Белая диагональная
+            </div>
+          </div>
+
+          <!-- Голубая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalBlueVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Голубая диагональная
+            </div>
+          </div>
+
+          <!-- Золотая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalGoldVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Золотая диагональная
+            </div>
+          </div>
+
+          <!-- Розовая диагональная виньетка -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#diagonalPinkVignette" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Розовая диагональная
+            </div>
+          </div>
+          <!-- Градиент с угла в угол -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#cornerToCornerGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент с угла в угол
+            </div>
+          </div>
+
+          <!-- Градиент сверху вниз -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#topToBottomGradient" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Градиент сверху вниз
+            </div>
+          </div>
+
+          <!-- Радужный эффект -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#rainbowEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Радужный эффект
+            </div>
+          </div>
+
+          <!-- Маска с фигурами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#shapeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с фигурами
+            </div>
+          </div>
+
+          <!-- Маска с текстом -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#textEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с текстом
+            </div>
+          </div>
+
+          <!-- Маска с полосами -->
+          <div class="relative" style="aspect-ratio: 472/315">
+            <svg
+              class="absolute inset-0 w-full h-full rounded-lg"
+              viewBox="0 0 472 315"
+              preserveAspectRatio="xMidYMid meet"
+              xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink"
+            >
+              <image
+                href="Pic_1.jpg"
+                width="472"
+                height="315"
+                preserveAspectRatio="xMidYMid slice"
+              />
+              <use href="vignette-mask.svg#stripeEffect" />
+            </svg>
+            <div
+              class="absolute bottom-2 left-2 bg-black bg-opacity-50 text-white px-2 py-1 text-sm"
+            >
+              Маска с полосами
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
